@@ -1,0 +1,85 @@
+{
+  "limit": 6,
+  "pieces": [
+    {
+      "name": "Panela de Barro Preto",
+      "technique": "ceramics",
+      "material": "clay",
+      "region": "Southeast",
+      "year": 1988,
+      "condition": 92,
+      "rarity": 78,
+      "story": 90
+    },
+    {
+      "name": "Rede de Renda de Bilro",
+      "technique": "lace",
+      "material": "cotton thread",
+      "region": "Northeast",
+      "year": 1975,
+      "condition": 84,
+      "rarity": 88,
+      "story": 95
+    },
+    {
+      "name": "Cesto de Palha Trancada",
+      "technique": "basketry",
+      "material": "straw",
+      "region": "North",
+      "year": 2001,
+      "condition": 96,
+      "rarity": 55,
+      "story": 70
+    },
+    {
+      "name": "Viola de Cocho",
+      "technique": "luthiery",
+      "material": "wood",
+      "region": "Midwest",
+      "year": 1962,
+      "condition": 71,
+      "rarity": 93,
+      "story": 97
+    },
+    {
+      "name": "Manto de Penas Cerimonial",
+      "technique": "featherwork",
+      "material": "feathers",
+      "region": "North",
+      "year": 1948,
+      "condition": 63,
+      "rarity": 99,
+      "story": 98
+    },
+    {
+      "name": "Azulejo Pintado a Mao",
+      "technique": "ceramics",
+      "material": "glazed clay",
+      "region": "South",
+      "year": 1995,
+      "condition": 98,
+      "rarity": 60,
+      "story": 66
+    },
+    {
+      "name": "Boneca de Pano da Feira",
+      "technique": "dollmaking",
+      "material": "fabric",
+      "region": "Northeast",
+      "year": 2010,
+      "condition": 99,
+      "rarity": 40,
+      "story": 58
+    },
+    {
+      "name": "Escultura em Pedra-Sabao",
+      "technique": "stone carving",
+      "material": "soapstone",
+      "region": "Southeast",
+      "year": 1979,
+      "condition": 88,
+      "rarity": 82,
+      "story": 84
+    }
+  ]
+}
